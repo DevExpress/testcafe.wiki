@@ -14,9 +14,9 @@ This will log all kinds of messages for all user-agents. As you see you can use 
 
 *Filtering examples:*
 ```shell
-DEBUG=testcafe:test-run:IE 11.0.0 / Windows 10 0.0.0:* gulp test-functional
+DEBUG=testcafe:test-run:Chrome*:* gulp test-functional
 ```
-Will log only message for `IE` only.
+Will log only message for `Chrome` only.
 
 ```shell
 DEBUG=testcafe:test-run:*:error gulp test-functional
