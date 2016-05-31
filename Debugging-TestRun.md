@@ -1,7 +1,6 @@
 You can debug `TestRun` workflow using `DEBUG` environment variable. If debugging enabled tescafe will log following events to console:
 - `tescafe:test-run:{userAgent}:driver-message` - incoming message from `Driver`.
-- `tescafe:test-run:{userAgent}:enqueued-command` - command given to `TestRun`.
-- `tescafe:test-run:{userAgent}:executing-command` - `TestRun` started execution of the command.
+- `tescafe:test-run:{userAgent}:command` - `TestRun` started execution of the command.
 
 ## Using locally
 You can enable debugging by specifying environment variable. 
