@@ -12,3 +12,5 @@ After that, you are ready to build the website.
 2. `git checkout gh-pages`
 3. copy `/site/deploy/**/*` to the root directory
 4. stage, commit, push, pull request
+
+After the website is pushed to your fork, you can preview it at https://yourname.github.io/testcafe before merging the pull request
