@@ -1,3 +1,11 @@
+You will need to [install Ruby](https://www.ruby-lang.org/en/documentation/installation/) with the following gems.
+
+```sh
+gem install jekyll htmlentities sanitize redcarpet jekyll-sitemap
+```
+
+After that, you are ready to build the website.
+
 0. Make sure that `master` and `gh-pages` branches in your fork are even with upstream.
    Checkout `master`
 1. `gulp build-website-production`
