@@ -1,8 +1,9 @@
-You will need to [install Ruby](https://www.ruby-lang.org/en/documentation/installation/) with the following gems.
+You will need to [install Ruby](https://www.ruby-lang.org/en/documentation/installation/) and the following gems.
 
 ```sh
 gem install jekyll htmlentities sanitize redcarpet jekyll-sitemap
 ```
+To install Ruby, you may need to install the MSIS2 component and run `ridk install`.
 
 After that, you are ready to build the website.
 
