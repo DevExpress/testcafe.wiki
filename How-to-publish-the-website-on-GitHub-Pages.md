@@ -1,7 +1,7 @@
-You will need to [install Ruby](https://www.ruby-lang.org/en/documentation/installation/) and the following gems.
+You will need to [install Ruby](https://www.ruby-lang.org/en/documentation/installation/) and the dependencies.
 
 ```sh
-gem install jekyll htmlentities sanitize redcarpet jekyll-sitemap jekyll-redirect-from
+bundle install
 ```
 To install Ruby, you may need to install the MSIS2 component and run `ridk install` (see https://github.com/oneclick/rubyinstaller2#the-ridk-command).
 
