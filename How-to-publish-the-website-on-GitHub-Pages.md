@@ -14,4 +14,4 @@ After that, you are ready to build the website.
 3. copy `/site/deploy/**/*` to the root directory replacing all files
 4. stage, commit, push, pull request
 
-After the website is pushed to your fork, you can preview it at https://yourname.github.io/testcafe before merging the pull request
+After the website is pushed to your fork, you can preview it at https://yourname.github.io/testcafe (if your fork has GitHub pages enabled) before merging the pull request
