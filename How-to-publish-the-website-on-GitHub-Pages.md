@@ -4,6 +4,8 @@ You will need to [install Ruby](https://www.ruby-lang.org/en/documentation/insta
 bundle install
 ```
 
+> Make sure you don't have Ruby >= 2.7 or Jekyll >= 4 installed side-by-side. They are not supported and can interrupt website builds. Make sure to remove them if you installed them earlier on this machine. 
+
 To install Ruby, you may need to install the MSIS2 component and run `ridk install` (see https://github.com/oneclick/rubyinstaller2#the-ridk-command).
 
 After that, you are ready to build the website.
