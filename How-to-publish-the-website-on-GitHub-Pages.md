@@ -16,9 +16,15 @@ After that, you are ready to build the website.
     >
     > Don't forget to fetch `upstream` beforehand.
 
-    Checkout `master`.
-1. `gulp build-website-production`
-2. `git checkout gh-pages`
+1. Checkout `master`:
+
+    `git checkout master`
+2. Build the website:
+
+    `gulp build-website-production`
+3. Checkout `gh-pages`
+
+    `git checkout gh-pages`
 3. copy `/site/deploy/**/*` to the root directory replacing all files
 
     > `cp -fR site/deploy/** .` on bash
