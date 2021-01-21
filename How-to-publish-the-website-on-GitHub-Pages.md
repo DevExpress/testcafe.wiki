@@ -10,8 +10,13 @@ To install Ruby, you may need to install the MSIS2 component and run `ridk insta
 
 After that, you are ready to build the website.
 
-0. Make sure that `master` and `gh-pages` branches in your fork are even with upstream.
-   Checkout `master`
+0. Make sure that `master` and `gh-pages` branches in your fork are even with `upstream`.
+
+    > I usually do `git rebase upstream/master` for `master` and `git reset --hard upstream/gh-pages` for `gh-pages` because rebase doesn't do well for the latter.
+    >
+    > Don't forget to fetch `upstream` beforehand.
+
+    Checkout `master`.
 1. `gulp build-website-production`
 2. `git checkout gh-pages`
 3. copy `/site/deploy/**/*` to the root directory replacing all files
