@@ -25,9 +25,9 @@ After that, you are ready to build the website.
 3. Checkout `gh-pages`:
 
     `git checkout gh-pages`
-3. copy `/site/deploy/**/*` to the root directory replacing all files
+3. copy `/site/deploy/**/*` to the root directory replacing all files:
 
-    `cp -fR site/deploy/** .` on bash
+    `cp -fR site/deploy/** .` (in bash)
 
     > `/site/deploy/**/*` survives checkout to `gh-pages` as it's git-ignored
 4. stage, commit, push, pull request
