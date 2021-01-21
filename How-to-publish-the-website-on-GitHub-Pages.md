@@ -30,6 +30,6 @@ After that, you are ready to build the website.
     `cp -fR site/deploy/** .` (in bash)
 
     > `/site/deploy/**/*` survives checkout to `gh-pages` as it's git-ignored
-4. stage, commit, push, pull request
+4. stage, commit to `gh-pages`, push this branch, then pull request
 
 After the website is pushed to your fork, you can preview it at https://yourname.github.io/testcafe (if your fork has GitHub pages enabled) before merging the pull request
