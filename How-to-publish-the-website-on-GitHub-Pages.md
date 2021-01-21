@@ -22,12 +22,14 @@ After that, you are ready to build the website.
 2. Build the website:
 
     `gulp build-website-production`
-3. Checkout `gh-pages`
+3. Checkout `gh-pages`:
 
     `git checkout gh-pages`
 3. copy `/site/deploy/**/*` to the root directory replacing all files
 
-    > `cp -fR site/deploy/** .` on bash
+    `cp -fR site/deploy/** .` on bash
+
+    > `/site/deploy/**/*` survives checkout to `gh-pages` as it's git-ignored
 4. stage, commit, push, pull request
 
 After the website is pushed to your fork, you can preview it at https://yourname.github.io/testcafe (if your fork has GitHub pages enabled) before merging the pull request
